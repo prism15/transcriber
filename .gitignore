@@ -1,0 +1,17 @@
+# Virtual environments
+venv/
+transcript_venv/
+env/
+
+# Python cache
+__pycache__/
+
+# Outputs and generated files
+outputs/
+
+# Audio recordings
+*.wav
+*.mp3
+
+# Model files (if any)
+*.pt
